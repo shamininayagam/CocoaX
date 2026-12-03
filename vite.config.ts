@@ -7,7 +7,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/cocoax-chocolate-store/',
+    base: '/CocoaX/',
 
     plugins: [
       react(),
