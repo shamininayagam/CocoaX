@@ -1,0 +1,1225 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CocoaX — Royal Luxury × Loud Flavour</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea89abe818b8679d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'royal-purple': '#2A0B3B',
+        'royal-purple-rich': '#3D1254',
+        'royal-burgundy': '#5C1028',
+        'royal-burgundy-deep': '#3E0819',
+        'champagne-gold': '#E6C27A',
+        'champagne-gold-bright': '#F5DFB0',
+        'cacao-orange': '#FF5C00',
+        'cacao-orchid': '#D946EF',
+        'cacao-pink': '#FF3EA5',
+        'cacao-cream': '#FAF3E8',
+        'cacao-brown': '#3B1E14',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#220A03',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#3B1E14',
+        'light-on-primary-container': '#FFDBD0',
+        'light-secondary': '#5C1028',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E6C27A',
+        'light-on-secondary-container': '#220A03',
+        'light-tertiary': '#2A0B3B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F3E8FF',
+        'light-on-tertiary-container': '#2A0B3B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF3E8',
+        'light-on-background': '#1E1B15',
+        'light-surface': '#FAF3E8',
+        'light-surface-dim': '#E0D9CF',
+        'light-surface-bright': '#FFF8EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4EDE2',
+        'light-surface-container': '#EEE7DC',
+        'light-surface-container-high': '#E8E2D7',
+        'light-surface-container-highest': '#DFD7CA',
+        'light-on-surface': '#1E1B15',
+        'light-surface-variant': '#F2DED9',
+        'light-on-surface-variant': '#514440',
+        'light-outline': '#83746F',
+        'light-outline-variant': '#D5C3BD',
+        'light-inverse-surface': '#2A0B3B',
+        'light-inverse-on-surface': '#FAF3E8',
+        'light-inverse-primary': '#E6C27A',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#E6C27A',
+        'dark-on-primary': '#220A03',
+        'dark-primary-container': '#2A0B3B',
+        'dark-on-primary-container': '#F5DFB0',
+        'dark-secondary': '#F5DFB0',
+        'dark-on-secondary': '#3E0819',
+        'dark-secondary-container': '#5C1028',
+        'dark-on-secondary-container': '#FAF3E8',
+        'dark-tertiary': '#E9D5FF',
+        'dark-on-tertiary': '#2A0B3B',
+        'dark-tertiary-container': '#3D1254',
+        'dark-on-tertiary-container': '#FAF3E8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#16071E',
+        'dark-on-background': '#FAF3E8',
+        'dark-surface': '#16071E',
+        'dark-surface-dim': '#16071E',
+        'dark-surface-bright': '#3D1254',
+        'dark-surface-container-lowest': '#0F0414',
+        'dark-surface-container-low': '#2A0B3B',
+        'dark-surface-container': '#351047',
+        'dark-surface-container-high': '#431559',
+        'dark-surface-container-highest': '#5C1028',
+        'dark-on-surface': '#FAF3E8',
+        'dark-surface-variant': '#514440',
+        'dark-on-surface-variant': '#D5C3BD',
+        'dark-outline': '#9D8D89',
+        'dark-outline-variant': '#514440',
+        'dark-inverse-surface': '#FAF3E8',
+        'dark-inverse-on-surface': '#220A03',
+        'dark-inverse-primary': '#5C1028',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '74px', letterSpacing: '-2.0px', fontWeight: '800' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.8px', fontWeight: '800' }],
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '48px', letterSpacing: '-1.0px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-lift': '220ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'card-lift': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&amp;family=Space+Mono:wght@400;700&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    @keyframes marquee-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marquee-scroll 26s linear infinite;
+    }
+    .animate-marquee:hover {
+      animation-play-state: paused;
+    }
+    .gold-foil-rule {
+      background: linear-gradient(90deg, #E6C27A 0%, #F5DFB0 50%, #E6C27A 100%);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-marquee { animation: none; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-champagne-gold selection:text-light-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Top Navigation (Royal Purple × Champagne Gold) -->
+    <header class="sticky top-0 z-40 bg-royal-purple text-light-on-primary border-b border-champagne-gold/30">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-xs group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold rounded-sm">
+          <span class="font-display text-headline-md text-light-on-primary tracking-tight">CocoaX</span>
+          <span class="w-2.5 h-2.5 rounded-full bg-champagne-gold transition-transform duration-state-change ease-state-change group-hover:scale-125" aria-hidden="true"></span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#bars" class="font-body text-label-lg text-cacao-cream hover:text-champagne-gold transition-colors duration-state-change">Bars</a>
+          <a href="#mission" class="font-body text-label-lg text-cacao-cream hover:text-champagne-gold transition-colors duration-state-change">Mission</a>
+          <a href="#about" class="font-body text-label-lg text-cacao-cream hover:text-champagne-gold transition-colors duration-state-change">About</a>
+          <a href="#why-cocoax" class="font-body text-label-lg text-cacao-cream hover:text-champagne-gold transition-colors duration-state-change">Why CocoaX</a>
+          <a href="#contact" class="font-body text-label-lg text-cacao-cream hover:text-champagne-gold transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button id="open-bag-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open shopping bag" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full bg-royal-purple-rich text-champagne-gold border border-champagne-gold/40 transition-colors duration-state-change ease-state-change hover:bg-champagne-gold hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span id="bag-count-badge" class="hidden absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-cacao-pink text-light-on-primary font-label text-label-md flex items-center justify-center tabular-nums">0</span>
+          </button>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-royal-purple-rich text-champagne-gold border border-champagne-gold/40 transition-colors duration-state-change hover:bg-royal-burgundy">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Nav Panel -->
+      <div id="mobile-nav-panel" class="hidden md:hidden border-t border-champagne-gold/25 bg-royal-purple-rich px-gutter-lg py-gutter-md">
+        <nav aria-label="Mobile" class="flex flex-col gap-gutter-sm">
+          <a href="#bars" class="mobile-nav-link py-gutter-xs font-body text-label-lg text-cacao-cream hover:text-champagne-gold">Bars</a>
+          <a href="#mission" class="mobile-nav-link py-gutter-xs font-body text-label-lg text-cacao-cream hover:text-champagne-gold">Mission</a>
+          <a href="#about" class="mobile-nav-link py-gutter-xs font-body text-label-lg text-cacao-cream hover:text-champagne-gold">About</a>
+          <a href="#why-cocoax" class="mobile-nav-link py-gutter-xs font-body text-label-lg text-cacao-cream hover:text-champagne-gold">Why CocoaX</a>
+          <a href="#contact" class="mobile-nav-link py-gutter-xs font-body text-label-lg text-cacao-cream hover:text-champagne-gold">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Dramatic Luxury Campaign Hero & Brand Mission Section (Dark Royal Purple × Burgundy) -->
+      <section id="mission" class="relative overflow-hidden bg-gradient-to-br from-royal-purple via-royal-burgundy-deep to-light-primary text-cacao-cream pt-gutter-xl pb-section">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-royal-purple-rich text-champagne-gold-bright border border-champagne-gold/40 font-label text-label-md">
+                  <span class="material-symbols-outlined text-title-md text-champagne-gold" aria-hidden="true">diamond</span>
+                  <span data-design-text-token="label-md">CHOCOLATE COUTURE</span>
+                </span>
+                <span class="px-gutter-md py-gutter-sm rounded-full bg-champagne-gold text-light-primary font-label text-label-md">DROP 04 • ROYAL EDITION</span>
+              </div>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-light-on-primary text-balance">
+                DARK CACAO. <span class="text-champagne-gold">ROYAL</span> FLAVOUR.
+              </h1>
+
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-champagne-gold-bright/90 max-w-prose text-pretty">
+                Our mission is simple: retire boring, dusty dark chocolate. CocoaX turns ethically sourced heirloom cacao into an electric, unapologetically decadent daily ritual—crafted for bold palates and late-night cravings.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <a href="#bars" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-champagne-gold text-light-primary font-body text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-champagne-gold-bright focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+                  <span data-design-text-token="label-lg">Shop the Drop</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+                </a>
+
+                <a href="#about" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-royal-burgundy text-light-on-primary border border-champagne-gold/40 font-body text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-royal-purple-rich focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+                  <span data-design-text-token="label-lg">Our Story</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Larger Dramatic Campaign Imagery -->
+            <div class="lg:col-span-6">
+              <div class="relative rounded-xl overflow-hidden bg-royal-purple-rich border border-champagne-gold/50 group">
+                <div class="h-1.5 w-full gold-foil-rule" aria-hidden="true"></div>
+                <div class="relative overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-ADXn-tXwTV4Z2WAs_FP8YvHXn-134ZwRzyBZaTFkf_dsfRl1w84rraa8JIYw-bJYaZtX8_Qy-W_yYb1gCwOqPitUpR0ZNJ7ylyL0OI28ClNlPFzQNOO5NGHZyALkLQl0qwohN3VPUViFEfWOJTOeLvHa4zzbbe_hF9z8sH9x7kzLMOgtE_WQk8kFESZ653cTSwoxY78d_klOrgAYFqs3CloHhCFeakDLvHc0AEHOO7m_G85IrDyAURO2" alt="Stacked CocoaX dark chocolate bars with roasted cacao nibs, flaky sea salt, and blood orange zest" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="ea4f9606046a8e53===../../images/hero_cocoax_stack.jpg">
+                  <span class="absolute top-4 right-4 px-gutter-md py-gutter-xs rounded-full bg-royal-purple/90 text-champagne-gold border border-champagne-gold/50 font-label text-label-md">LIMITED COUTURE</span>
+                </div>
+                <div class="p-gutter-lg bg-light-primary text-light-on-primary flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md border-t border-champagne-gold/30">
+                  <div>
+                    <p class="font-label text-label-md text-champagne-gold">COLLECTOR&#39;S BOX • 7 BARS</p>
+                    <p class="font-headline text-headline-sm text-light-on-primary">The Royal Variety Vault</p>
+                  </div>
+                  <div class="flex items-center gap-gutter-md">
+                    <span class="font-label text-title-lg text-champagne-gold-bright tabular-nums">$58.00</span>
+                    <button type="button" data-add-id="variety-vault" data-add-name="The Royal Variety Vault (7 Bars)" data-add-price="58.00" class="add-to-bag-btn px-gutter-md py-gutter-sm rounded-full bg-champagne-gold text-light-primary font-body text-label-lg hover:bg-champagne-gold-bright transition-colors">
+                      Add Box
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Kinetic Marquee Banner (Rich Burgundy × Champagne Gold) -->
+      <div class="bg-royal-burgundy text-champagne-gold-bright py-gutter-md overflow-hidden border-y border-champagne-gold/40" aria-hidden="true">
+        <div class="animate-marquee flex items-center gap-gutter-xl whitespace-nowrap font-label text-label-md tracking-wider">
+          <span>72%–88% SINGLE-ORIGIN CACAO</span>
+          <span class="text-champagne-gold">✦</span>
+          <span>ROYAL COUTURE PACKAGING</span>
+          <span class="text-cacao-cream">✦</span>
+          <span>DIRECT-TRADE FARMS</span>
+          <span class="text-champagne-gold">✦</span>
+          <span>ZERO PALM OIL</span>
+          <span class="text-cacao-cream">✦</span>
+          <span>SMALL-BATCH ROASTED</span>
+          <span class="text-champagne-gold">✦</span>
+          <span>72%–88% SINGLE-ORIGIN CACAO</span>
+          <span class="text-cacao-cream">✦</span>
+          <span>ROYAL COUTURE PACKAGING</span>
+          <span class="text-champagne-gold">✦</span>
+          <span>DIRECT-TRADE FARMS</span>
+          <span class="text-cacao-cream">✦</span>
+          <span>ZERO PALM OIL</span>
+          <span class="text-champagne-gold">✦</span>
+          <span>SMALL-BATCH ROASTED</span>
+        </div>
+      </div>
+
+      <!-- Product Categories & Showcase (Alternating Light Silk Cream Section) -->
+      <section id="bars" class="bg-light-surface text-light-on-surface py-section">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-royal-burgundy uppercase">THE COUTURE LINEUP</span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+                Pick Your Intensity
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+              Seven signature dark chocolate bars across every mood—tap any bar to inspect tasting notes or add straight to your bag.
+            </p>
+          </div>
+
+          <!-- Category Filter Chips (All 7 Varieties Preserved) -->
+          <div role="group" aria-label="Filter chocolate categories" class="flex flex-wrap items-center gap-gutter-sm mb-gutter-xl">
+            <button data-filter="all" data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-royal-purple text-champagne-gold font-label text-label-md transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">All Bars (7)</span>
+            </button>
+            <button data-filter="classic" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change hover:bg-royal-purple hover:text-champagne-gold hover:border-royal-purple">
+              <span data-design-text-token="label-md">Classic Dark</span>
+            </button>
+            <button data-filter="extra-dark" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change hover:bg-royal-purple hover:text-champagne-gold hover:border-royal-purple">
+              <span data-design-text-token="label-md">Extra-Dark</span>
+            </button>
+            <button data-filter="sea-salt" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change hover:bg-royal-purple hover:text-champagne-gold hover:border-royal-purple">
+              <span data-design-text-token="label-md">Sea Salt</span>
+            </button>
+            <button data-filter="orange" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change hover:bg-royal-purple hover:text-champagne-gold hover:border-royal-purple">
+              <span data-design-text-token="label-md">Orange-Infused</span>
+            </button>
+            <button data-filter="almond" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change hover:bg-royal-purple hover:text-champagne-gold hover:border-royal-purple">
+              <span data-design-text-token="label-md">Almond Dark</span>
+            </button>
+            <button data-filter="chilli" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change hover:bg-royal-purple hover:text-champagne-gold hover:border-royal-purple">
+              <span data-design-text-token="label-md">Chilli</span>
+            </button>
+            <button data-filter="sugar-free" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change hover:bg-royal-purple hover:text-champagne-gold hover:border-royal-purple">
+              <span data-design-text-token="label-md">Sugar-Free</span>
+            </button>
+          </div>
+
+          <!-- Product Grid (Couture Packaging Cards) -->
+          <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- 1. Classic Dark -->
+            <article data-category="classic" data-product-id="midnight-velvet" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card group h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col transition-transform duration-card-lift ease-card-lift hover:-translate-y-1.5 hover:border-champagne-gold">
+              <div class="px-gutter-md py-gutter-xs bg-light-primary text-champagne-gold flex items-center justify-between">
+                <span class="font-label text-label-md">EDITION N°01 • CLASSIC DARK</span>
+                <span class="font-label text-label-md tabular-nums">72%</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-md flex-1">
+                <button type="button" data-open-detail="midnight-velvet" class="detail-trigger relative rounded-md overflow-hidden bg-light-surface-container aspect-[4/3] text-left">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYPhTBwRxrl2yeZSIJIJrs7Pcp9qNB8aO9m6T2W98iUm80vEiiYhlwCbsNoCjZmPELb8pJBW55kK9g2n2ktNMaIA2ZtAk0WQ7PQGnB8Y5cjIEfruZYp0OUOPvoZtldKhYSvuuYqlWjzMMRFkgBhiCzwMGmnu_geDpMPfLiNC-ygFA1Vco-MJ4UjmLwo_tlLwX8x7WR4wSUq9hmeyxh_FayCdj-ULeeFj2bBi5TQGc9HRq3yb2P4Yc-Fy_L" alt="Midnight Velvet 72% Classic Dark Chocolate Bar" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="db171eb4db274f64===../../images/prod_classic_dark.jpg">
+                  <span class="absolute bottom-3 right-3 px-gutter-sm py-gutter-xs rounded-full bg-royal-purple/90 text-champagne-gold font-label text-label-md">Quick View</span>
+                </button>
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <h3 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Midnight Velvet</h3>
+                    <p class="font-label text-label-md text-royal-burgundy" data-design-text-token="label-md">Roasted Espresso + Fudge</p>
+                  </div>
+                  <span class="font-label text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">$8.50</span>
+                </header>
+                <div class="flex-1">
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Our flagship classic dark bar—silky smooth melt, clean snap, and warm caramelised cacao depth.</p>
+                </div>
+                <footer class="pt-gutter-xs flex items-center gap-gutter-sm">
+                  <button type="button" data-add-id="midnight-velvet" data-add-name="Midnight Velvet (72%)" data-add-price="8.50" class="add-to-bag-btn flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-royal-purple text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-champagne-gold hover:text-light-primary">
+                    <span data-design-text-token="label-lg">Add to Bag</span>
+                  </button>
+                  <button type="button" data-open-detail="midnight-velvet" aria-label="Inspect Midnight Velvet details" class="detail-trigger inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container text-royal-purple border border-light-outline-variant hover:border-royal-purple transition-colors">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- 2. Extra-Dark -->
+            <article data-category="extra-dark" data-product-id="obsidian-88" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card group h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col transition-transform duration-card-lift ease-card-lift hover:-translate-y-1.5 hover:border-champagne-gold">
+              <div class="px-gutter-md py-gutter-xs bg-royal-purple text-champagne-gold flex items-center justify-between">
+                <span class="font-label text-label-md">EDITION N°02 • EXTRA-DARK</span>
+                <span class="font-label text-label-md tabular-nums">88%</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-md flex-1">
+                <button type="button" data-open-detail="obsidian-88" class="detail-trigger relative rounded-md overflow-hidden bg-light-surface-container aspect-[4/3] text-left">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0pTEyzIQ8NjKX5TZ39Coo3L-zhyfBjXvc_7HDOIkLfLAleY78hCs_116z1Mzso2FUteM4o4Or6FLwdAf33ACPU5qgA2vo9IK3pknFRisT6YYe5ofYKKXRaooG6E-iEHVTiGn7KNiyh4ecF09rT8BtrT551FjDybrPKm_IkzUgArJk4dPjV-_n_EkGqxgioUecGVzH5IqgnKfgGmhhA9ULF_7Alotkb_Hpe0wGVPooaVg7yoIyysEa" alt="Obsidian 88% Extra-Dark Chocolate Bar" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="a95f6fdc21e452f3===../../images/prod_extra_dark.jpg">
+                  <span class="absolute bottom-3 right-3 px-gutter-sm py-gutter-xs rounded-full bg-royal-purple/90 text-champagne-gold font-label text-label-md">Quick View</span>
+                </button>
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <h3 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Obsidian 88</h3>
+                    <p class="font-label text-label-md text-royal-purple" data-design-text-token="label-md">Black Cherry + Raw Nibs</p>
+                  </div>
+                  <span class="font-label text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">$9.50</span>
+                </header>
+                <div class="flex-1">
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Extra-dark, zero bitterness. Slow-conched for 48 hours to unlock bright stone-fruit notes and intense richness.</p>
+                </div>
+                <footer class="pt-gutter-xs flex items-center gap-gutter-sm">
+                  <button type="button" data-add-id="obsidian-88" data-add-name="Obsidian 88 (88%)" data-add-price="9.50" class="add-to-bag-btn flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-royal-purple text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-champagne-gold hover:text-light-primary">
+                    <span data-design-text-token="label-lg">Add to Bag</span>
+                  </button>
+                  <button type="button" data-open-detail="obsidian-88" aria-label="Inspect Obsidian 88 details" class="detail-trigger inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container text-royal-purple border border-light-outline-variant hover:border-royal-purple transition-colors">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- 3. Sea Salt -->
+            <article data-category="sea-salt" data-product-id="tide-crunch" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card group h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col transition-transform duration-card-lift ease-card-lift hover:-translate-y-1.5 hover:border-champagne-gold">
+              <div class="px-gutter-md py-gutter-xs bg-royal-burgundy text-champagne-gold flex items-center justify-between">
+                <span class="font-label text-label-md">EDITION N°03 • SEA SALT</span>
+                <span class="font-label text-label-md tabular-nums">75%</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-md flex-1">
+                <button type="button" data-open-detail="tide-crunch" class="detail-trigger relative rounded-md overflow-hidden bg-light-surface-container aspect-[4/3] text-left">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDz976H9-9C--uGyyc9_DLioxW-0bFdnKP83W4LTUGjhMkuk2gs0ZylZO7oaGajTOdc4mGrzdbgo-DXyQUqr-m2Byom9JVUhvhgl8-FYyMyKZWfkT69cEfChOKvPzFuuEeQPKxo2WNIXvbtuZ2vKF2OPszjHcobt26J7-FwUcDf8I4DFj65b1PLqkSCHcaydGLfrjksj3cam-WjF8IAVcfha8n2VowJK7r1Y5ruYhRsa1QbWzZHCQ" alt="Tide and Crunch 75% Sea Salt Dark Chocolate Bar" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="b4494e6faccacdd5===../../images/prod_sea_salt.jpg">
+                  <span class="absolute bottom-3 right-3 px-gutter-sm py-gutter-xs rounded-full bg-royal-purple/90 text-champagne-gold font-label text-label-md">Quick View</span>
+                </button>
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <h3 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Tide &amp; Crunch</h3>
+                    <p class="font-label text-label-md text-royal-burgundy" data-design-text-token="label-md">Maldon Flakes + Toffee</p>
+                  </div>
+                  <span class="font-label text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">$9.00</span>
+                </header>
+                <div class="flex-1">
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Crisp pyramid sea salt crystals hand-scattered across velvety 75% dark chocolate for that sweet-salty hit.</p>
+                </div>
+                <footer class="pt-gutter-xs flex items-center gap-gutter-sm">
+                  <button type="button" data-add-id="tide-crunch" data-add-name="Tide &amp; Crunch (75%)" data-add-price="9.00" class="add-to-bag-btn flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-royal-purple text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-champagne-gold hover:text-light-primary">
+                    <span data-design-text-token="label-lg">Add to Bag</span>
+                  </button>
+                  <button type="button" data-open-detail="tide-crunch" aria-label="Inspect Tide and Crunch details" class="detail-trigger inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container text-royal-purple border border-light-outline-variant hover:border-royal-purple transition-colors">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- 4. Orange-Infused -->
+            <article data-category="orange" data-product-id="solar-zest" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card group h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col transition-transform duration-card-lift ease-card-lift hover:-translate-y-1.5 hover:border-champagne-gold">
+              <div class="px-gutter-md py-gutter-xs bg-champagne-gold text-light-primary flex items-center justify-between">
+                <span class="font-label text-label-md">EDITION N°04 • ORANGE-INFUSED</span>
+                <span class="font-label text-label-md tabular-nums">75%</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-md flex-1">
+                <button type="button" data-open-detail="solar-zest" class="detail-trigger relative rounded-md overflow-hidden bg-light-surface-container aspect-[4/3] text-left">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9XsDZ0QwvJwVFNPs5xL5DBpRp6ws5dODMhl7q006mxMqRnjTXHhFWU2fY79LuFC_XQj_eRxIOtqZGDy_fbLSWRt0mmjEnlozWgfDIox2jfpquUYM7Fdp-r3YAeFPwNx49I7Y4Dq2RbzeLUeYIEejgVrOhoU_j7_Y3XKquIdioUpWG-wmkiWCaAfFex72CKUff2ad2Ac6bDtw8TNdjYu-xu-oGzmKyB2nhE9g3XGqkPsgE09NortSL8IDo3g" alt="Solar Zest 75% Orange-Infused Dark Chocolate Bar" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="b695e3b074060d2f===../../images/prod_orange_chilli.jpg">
+                  <span class="absolute bottom-3 right-3 px-gutter-sm py-gutter-xs rounded-full bg-royal-purple/90 text-champagne-gold font-label text-label-md">Quick View</span>
+                </button>
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <h3 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Solar Zest</h3>
+                    <p class="font-label text-label-md text-royal-burgundy" data-design-text-token="label-md">Blood Orange + Cardamom</p>
+                  </div>
+                  <span class="font-label text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">$9.50</span>
+                </header>
+                <div class="flex-1">
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-balance" data-design-text-token="body-sm">Cold-pressed Sicilian blood orange oil folded into bright Ecuadorian cacao with a subtle cardamom finish.</p>
+                </div>
+                <footer class="pt-gutter-xs flex items-center gap-gutter-sm">
+                  <button type="button" data-add-id="solar-zest" data-add-name="Solar Zest (75%)" data-add-price="9.50" class="add-to-bag-btn flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-royal-purple text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-champagne-gold hover:text-light-primary">
+                    <span data-design-text-token="label-lg">Add to Bag</span>
+                  </button>
+                  <button type="button" data-open-detail="solar-zest" aria-label="Inspect Solar Zest details" class="detail-trigger inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container text-royal-purple border border-light-outline-variant hover:border-royal-purple transition-colors">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- 5. Almond Dark -->
+            <article data-category="almond" data-product-id="toasted-crunch" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card group h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col transition-transform duration-card-lift ease-card-lift hover:-translate-y-1.5 hover:border-champagne-gold">
+              <div class="px-gutter-md py-gutter-xs bg-light-primary text-champagne-gold flex items-center justify-between">
+                <span class="font-label text-label-md">EDITION N°05 • ALMOND DARK</span>
+                <span class="font-label text-label-md tabular-nums">70%</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-md flex-1">
+                <button type="button" data-open-detail="toasted-crunch" class="detail-trigger relative rounded-md overflow-hidden bg-light-surface-container aspect-[4/3] text-left">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOGjqXefozJA6rde6nU6E-rlCo6FmQRE-AbvRiLWhkrSHKaf9hhfxFWpBzdpmUZw0OXJQuHCYNLxUQ2Jx9N2B7eLaS5DFK3xGHo6RRNkSkQnc-yR2kbaYozF1RnV9PEipDBy2xGCsZcdBOyn5389rsxzfG-WV3rT4OvGngDA5hbuCf0BvY4xqjfg5EDCkcXQp4v4Xw1zKflLi7m3DsETAqKaZPGNQ5FayMEwdNys6g371devTAyeuv8s5BLxBp" alt="Toasted Crunch 70% Almond Dark Chocolate Bar" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="359548659f9aedf1===../../images/prod_almond_sugarfree.jpg">
+                  <span class="absolute bottom-3 right-3 px-gutter-sm py-gutter-xs rounded-full bg-royal-purple/90 text-champagne-gold font-label text-label-md">Quick View</span>
+                </button>
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <h3 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Toasted Crunch</h3>
+                    <p class="font-label text-label-md text-royal-burgundy" data-design-text-token="label-md">Roasted Almond + Vanilla</p>
+                  </div>
+                  <span class="font-label text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">$9.50</span>
+                </header>
+                <div class="flex-1">
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Whole fire-roasted almonds packed into every square of 70% dark chocolate with Madagascar vanilla bean.</p>
+                </div>
+                <footer class="pt-gutter-xs flex items-center gap-gutter-sm">
+                  <button type="button" data-add-id="toasted-crunch" data-add-name="Toasted Crunch (70%)" data-add-price="9.50" class="add-to-bag-btn flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-royal-purple text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-champagne-gold hover:text-light-primary">
+                    <span data-design-text-token="label-lg">Add to Bag</span>
+                  </button>
+                  <button type="button" data-open-detail="toasted-crunch" aria-label="Inspect Toasted Crunch details" class="detail-trigger inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container text-royal-purple border border-light-outline-variant hover:border-royal-purple transition-colors">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- 6. Chilli -->
+            <article data-category="chilli" data-product-id="inferno-snap" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card group h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col transition-transform duration-card-lift ease-card-lift hover:-translate-y-1.5 hover:border-champagne-gold">
+              <div class="px-gutter-md py-gutter-xs bg-royal-burgundy text-champagne-gold flex items-center justify-between">
+                <span class="font-label text-label-md">EDITION N°06 • CHILLI HEAT</span>
+                <span class="font-label text-label-md tabular-nums">78%</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-md flex-1">
+                <button type="button" data-open-detail="inferno-snap" class="detail-trigger relative rounded-md overflow-hidden bg-light-surface-container aspect-[4/3] text-left">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9XsDZ0QwvJwVFNPs5xL5DBpRp6ws5dODMhl7q006mxMqRnjTXHhFWU2fY79LuFC_XQj_eRxIOtqZGDy_fbLSWRt0mmjEnlozWgfDIox2jfpquUYM7Fdp-r3YAeFPwNx49I7Y4Dq2RbzeLUeYIEejgVrOhoU_j7_Y3XKquIdioUpWG-wmkiWCaAfFex72CKUff2ad2Ac6bDtw8TNdjYu-xu-oGzmKyB2nhE9g3XGqkPsgE09NortSL8IDo3g" alt="Inferno Snap 78% Chilli Dark Chocolate Bar" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="b695e3b074060d2f===../../images/prod_orange_chilli.jpg">
+                  <span class="absolute bottom-3 right-3 px-gutter-sm py-gutter-xs rounded-full bg-royal-purple/90 text-champagne-gold font-label text-label-md">Quick View</span>
+                </button>
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <h3 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Inferno Snap</h3>
+                    <p class="font-label text-label-md text-royal-purple" data-design-text-token="label-md">Smoked Cayenne + Cinnamon</p>
+                  </div>
+                  <span class="font-label text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">$10.00</span>
+                </header>
+                <div class="flex-1">
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Starts rich and velvety, then hits with a warm, lingering kick of smoked red cayenne and Ceylon cinnamon.</p>
+                </div>
+                <footer class="pt-gutter-xs flex items-center gap-gutter-sm">
+                  <button type="button" data-add-id="inferno-snap" data-add-name="Inferno Snap (78%)" data-add-price="10.00" class="add-to-bag-btn flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-royal-purple text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-champagne-gold hover:text-light-primary">
+                    <span data-design-text-token="label-lg">Add to Bag</span>
+                  </button>
+                  <button type="button" data-open-detail="inferno-snap" aria-label="Inspect Inferno Snap details" class="detail-trigger inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container text-royal-purple border border-light-outline-variant hover:border-royal-purple transition-colors">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- 7. Sugar-Free Dark -->
+            <article data-category="sugar-free" data-product-id="zero-guilt" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card group h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col transition-transform duration-card-lift ease-card-lift hover:-translate-y-1.5 hover:border-champagne-gold">
+              <div class="px-gutter-md py-gutter-xs bg-royal-purple text-champagne-gold flex items-center justify-between">
+                <span class="font-label text-label-md">EDITION N°07 • SUGAR-FREE</span>
+                <span class="font-label text-label-md tabular-nums">80%</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-md flex-1">
+                <button type="button" data-open-detail="zero-guilt" class="detail-trigger relative rounded-md overflow-hidden bg-light-surface-container aspect-[4/3] text-left">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0pTEyzIQ8NjKX5TZ39Coo3L-zhyfBjXvc_7HDOIkLfLAleY78hCs_116z1Mzso2FUteM4o4Or6FLwdAf33ACPU5qgA2vo9IK3pknFRisT6YYe5ofYKKXRaooG6E-iEHVTiGn7KNiyh4ecF09rT8BtrT551FjDybrPKm_IkzUgArJk4dPjV-_n_EkGqxgioUecGVzH5IqgnKfgGmhhA9ULF_7Alotkb_Hpe0wGVPooaVg7yoIyysEa" alt="Zero Guilt 80% Sugar-Free Dark Chocolate Bar" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="a95f6fdc21e452f3===../../images/prod_extra_dark.jpg">
+                  <span class="absolute bottom-3 right-3 px-gutter-sm py-gutter-xs rounded-full bg-royal-purple/90 text-champagne-gold font-label text-label-md">Quick View</span>
+                </button>
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <h3 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Zero Guilt 80</h3>
+                    <p class="font-label text-label-md text-royal-burgundy" data-design-text-token="label-md">Monkfruit + Hazelnut</p>
+                  </div>
+                  <span class="font-label text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">$10.50</span>
+                </header>
+                <div class="flex-1">
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">All the decadent snap with zero added cane sugar—sweetened naturally with organic monkfruit extract.</p>
+                </div>
+                <footer class="pt-gutter-xs flex items-center gap-gutter-sm">
+                  <button type="button" data-add-id="zero-guilt" data-add-name="Zero Guilt 80 (Sugar-Free)" data-add-price="10.50" class="add-to-bag-btn flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-royal-purple text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-champagne-gold hover:text-light-primary">
+                    <span data-design-text-token="label-lg">Add to Bag</span>
+                  </button>
+                  <button type="button" data-open-detail="zero-guilt" aria-label="Inspect Zero Guilt 80 details" class="detail-trigger inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container text-royal-purple border border-light-outline-variant hover:border-royal-purple transition-colors">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us — Luxury Editorial Story Section (Rich Burgundy × Royal Purple) -->
+      <section id="about" class="bg-gradient-to-br from-royal-burgundy-deep via-royal-burgundy to-royal-purple text-cacao-cream py-section border-y border-champagne-gold/30">
+        <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6">
+            <div class="rounded-xl overflow-hidden border border-champagne-gold/50 bg-royal-purple p-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCsp479nb9c-FgSCTyiDSqihegJprMpLQDbrz57T9CMAB0Mr78kCAj64AJVBLzFM-SihkYN_JJEJqkidRMF3pWHfgpAZgIVv3tISg1wPS_BuEJzkx1fauqMqu-qMkV5oi6FszS_usAhlCNbca8YLG4FG5Q0N_eZuR3QNO9IlWNVxsEr6c_iwkt4SHV16Acao1VP2I1JlkzmCEk-d2EvURrU4GK4NI77tXLe9tmhcHDOpf7agtvXiTvfh2wK" alt="Tempered dark chocolate poured into modern geometric molds at the CocoaX studio" class="w-full aspect-[4/3] object-cover rounded-lg" data-stitch-original-src="433f747956d121bb===../../images/about_cacao_craft.jpg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="h-px w-8 bg-champagne-gold" aria-hidden="true"></span>
+              <span class="font-label text-label-md text-champagne-gold uppercase">ATELIER COCOAX • OUR STORY</span>
+            </div>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-primary text-balance">
+              Born From a Late-Night Cacao Obsession.
+            </h2>
+            <p class="font-body text-body-lg text-champagne-gold-bright/90 max-w-prose text-pretty">
+              We founded CocoaX because dark chocolate felt trapped in another century—either overly bitter or wrapped in predictable nostalgia. We partner directly with regenerative cacao growers in Ecuador and Ghana, roast in small batches, and fuse pure cacao butter with couture-grade botanicals.
+            </p>
+            <div class="grid grid-cols-2 gap-gutter-md pt-gutter-sm">
+              <div class="p-gutter-md rounded-md bg-royal-purple/80 border border-champagne-gold/40">
+                <p class="font-display text-headline-lg text-champagne-gold tabular-nums">100%</p>
+                <p class="font-label text-label-md text-light-on-primary">Traceable Direct-Trade Cacao</p>
+              </div>
+              <div class="p-gutter-md rounded-md bg-royal-purple/80 border border-champagne-gold/40">
+                <p class="font-display text-headline-lg text-champagne-gold-bright tabular-nums">48 HRS</p>
+                <p class="font-label text-label-md text-light-on-primary">Slow Stone-Conched Melt</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Us (Alternating Light Silk Cream Section) -->
+      <section id="why-cocoax" class="bg-light-surface text-light-on-surface py-section">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+            <span class="font-label text-label-md text-royal-purple uppercase">WHY CHOOSE US</span>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+              No Fillers. Just Craft &amp; Attitude.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md hover:border-champagne-gold transition-colors">
+              <div class="w-11 h-11 rounded-full bg-royal-purple text-champagne-gold flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">eco</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Single-Origin Cacao</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                We pay farmers 2.5x fair-trade minimums for heirloom Arriba Nacional and Trinitario beans—delivering natural berry, floral, and roasted cocoa notes.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md hover:border-champagne-gold transition-colors">
+              <div class="w-11 h-11 rounded-full bg-royal-burgundy text-champagne-gold flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_fire_department</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Unapologetic Flavours</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                From cold-pressed Sicilian blood orange to smoked cayenne and flaky Maldon salt, every recipe is tested in our flavour lab for maximum craveability.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md hover:border-champagne-gold transition-colors">
+              <div class="w-11 h-11 rounded-full bg-light-primary text-champagne-gold flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Clean Ingredients</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                100% pure cacao butter, unrefined organic coconut sugar or monkfruit, and real botanicals. Zero palm oil, zero soy lecithin, zero artificial junk.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md hover:border-champagne-gold transition-colors">
+              <div class="w-11 h-11 rounded-full bg-champagne-gold text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">palette</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Collectible Packaging</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Gold-stamped artist-collab sleeves printed on 100% recycled cotton paper with home-compostable inner foil—built for your desk and your feed.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Contact & Social Media Footer (Dark Cacao × Champagne Gold) -->
+    <footer id="contact" class="bg-light-primary text-light-on-primary pt-section pb-gutter-xl border-t border-champagne-gold/30">
+      <div class="max-w-7xl mx-auto px-gutter-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-champagne-gold/20">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-display text-display-md-mobile md:text-display-md text-light-on-primary">CocoaX</span>
+              <span class="w-3 h-3 rounded-full bg-champagne-gold" aria-hidden="true"></span>
+            </div>
+            <p class="font-body text-body-md text-cacao-cream/85 max-w-sm text-pretty">
+              Get first dibs on limited-batch couture drops, pop-up tastings, and midnight cacao restocks.
+            </p>
+            <form id="newsletter-form" class="flex flex-col sm:flex-row gap-gutter-sm pt-gutter-xs">
+              <label for="drop-email" class="sr-only">Email address</label>
+              <input id="drop-email" type="email" required placeholder="you@domain.com" class="flex-1 px-gutter-md py-gutter-sm rounded-full bg-royal-purple text-light-on-primary placeholder:text-champagne-gold-bright/50 border border-champagne-gold/40 focus:outline-none focus:ring-2 focus:ring-champagne-gold font-body text-body-md">
+              <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-champagne-gold text-light-primary font-body text-label-lg transition-transform duration-state-change hover:-translate-y-0.5 hover:bg-champagne-gold-bright">
+                Join the Club
+              </button>
+            </form>
+            <p id="newsletter-feedback" class="hidden font-label text-label-md text-champagne-gold">You&#39;re on the VIP list! Watch your inbox for Drop 05.</p>
+          </div>
+
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-md text-champagne-gold uppercase">CONTACT</h3>
+            <a href="mailto:hello@cocoax.club" class="font-body text-body-md text-light-on-primary hover:text-champagne-gold transition-colors">hello@cocoax.club</a>
+            <p class="font-body text-body-sm text-cacao-cream/80">142 Crosby St, Tasting Studio<br>New York, NY 10012</p>
+            <p class="font-label text-label-md text-champagne-gold-bright tabular-nums">+1 (212) 555-0194</p>
+          </div>
+
+          <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-md text-champagne-gold uppercase">FOLLOW THE DROP</h3>
+            <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+              <a href="#contact" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-royal-purple text-light-on-primary border border-champagne-gold/30 font-label text-label-md hover:bg-champagne-gold hover:text-light-primary transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+                <span>Instagram</span>
+              </a>
+              <a href="#contact" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-royal-purple text-light-on-primary border border-champagne-gold/30 font-label text-label-md hover:bg-champagne-gold hover:text-light-primary transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">music_note</span>
+                <span>TikTok</span>
+              </a>
+              <a href="#contact" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-royal-purple text-light-on-primary border border-champagne-gold/30 font-label text-label-md hover:bg-champagne-gold hover:text-light-primary transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+                <span>YouTube</span>
+              </a>
+              <a href="#contact" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-royal-purple text-light-on-primary border border-champagne-gold/30 font-label text-label-md hover:bg-champagne-gold hover:text-light-primary transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">alternate_email</span>
+                <span>X / Twitter</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <p class="font-label text-label-md text-cacao-cream/75">© 2026 CocoaX Cacao Co. Royal Luxury × Loud Flavour.</p>
+          <p class="font-label text-label-md text-champagne-gold">DIRECT TRADE • VEGAN FRIENDLY • SMALL BATCH</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Product Detail Modal (Couture Tasting Sheet) -->
+  <div id="product-detail-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <div id="detail-backdrop" class="absolute inset-0 bg-light-scrim/75"></div>
+    <div class="relative w-full max-w-3xl rounded-xl bg-light-surface text-light-on-surface border border-champagne-gold overflow-hidden">
+      <div class="h-1.5 w-full gold-foil-rule" aria-hidden="true"></div>
+      <button id="close-detail-btn" type="button" aria-label="Close product detail" class="absolute top-4 right-4 z-10 inline-flex items-center justify-center w-10 h-10 rounded-full bg-royal-purple text-champagne-gold hover:bg-champagne-gold hover:text-light-primary transition-colors">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+
+      <div class="grid grid-cols-1 md:grid-cols-12">
+        <div class="md:col-span-5 bg-royal-purple-rich">
+          <img id="detail-img" src="https://lh3.googleusercontent.com/aida/ALJJyrAYPhTBwRxrl2yeZSIJIJrs7Pcp9qNB8aO9m6T2W98iUm80vEiiYhlwCbsNoCjZmPELb8pJBW55kK9g2n2ktNMaIA2ZtAk0WQ7PQGnB8Y5cjIEfruZYp0OUOPvoZtldKhYSvuuYqlWjzMMRFkgBhiCzwMGmnu_geDpMPfLiNC-ygFA1Vco-MJ4UjmLwo_tlLwX8x7WR4wSUq9hmeyxh_FayCdj-ULeeFj2bBi5TQGc9HRq3yb2P4Yc-Fy_L" alt class="w-full h-full min-h-[240px] object-cover" data-stitch-original-src="db171eb4db274f64===../../images/prod_classic_dark.jpg">
+        </div>
+        <div class="md:col-span-7 p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span id="detail-edition" class="px-gutter-sm py-gutter-xs rounded-full bg-royal-purple text-champagne-gold font-label text-label-md">EDITION N°01</span>
+            <span id="detail-cacao" class="px-gutter-sm py-gutter-xs rounded-full bg-champagne-gold text-light-primary font-label text-label-md tabular-nums">72% CACAO</span>
+          </div>
+
+          <div class="flex items-baseline justify-between gap-gutter-md">
+            <h2 id="detail-title" class="font-display text-headline-lg-mobile md:text-headline-lg text-light-primary">Midnight Velvet</h2>
+            <span id="detail-price" class="font-label text-title-lg text-royal-burgundy tabular-nums">$8.50</span>
+          </div>
+
+          <p id="detail-notes" class="font-label text-label-md text-royal-purple uppercase">Roasted Espresso + Fudge</p>
+          <p id="detail-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty">Our flagship classic dark bar—silky smooth melt, clean snap, and warm caramelised cacao depth.</p>
+
+          <div class="grid grid-cols-3 gap-gutter-sm p-gutter-sm rounded-md bg-light-surface-container border border-light-outline-variant">
+            <div>
+              <p class="font-label text-label-md text-light-outline">ORIGIN</p>
+              <p id="detail-origin" class="font-body text-body-sm text-light-primary">Ecuador</p>
+            </div>
+            <div>
+              <p class="font-label text-label-md text-light-outline">WEIGHT</p>
+              <p class="font-body text-body-sm text-light-primary tabular-nums">80g / 2.8oz</p>
+            </div>
+            <div>
+              <p class="font-label text-label-md text-light-outline">FINISH</p>
+              <p id="detail-finish" class="font-body text-body-sm text-light-primary">Velvet Snap</p>
+            </div>
+          </div>
+
+          <label class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+            <input id="detail-gift-wrap" type="checkbox" class="rounded border-light-outline text-royal-purple focus:ring-champagne-gold">
+            <span class="font-body text-body-sm text-light-primary">Add complimentary gold-foil couture gift sleeve</span>
+          </label>
+
+          <div class="flex items-center gap-gutter-md pt-gutter-xs">
+            <div class="flex items-center gap-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant px-gutter-sm py-gutter-xs">
+              <button id="detail-qty-dec" type="button" class="w-8 h-8 rounded-full hover:bg-champagne-gold font-label text-label-md" aria-label="Decrease quantity">-</button>
+              <span id="detail-qty" class="font-label text-label-md tabular-nums px-gutter-xs">1</span>
+              <button id="detail-qty-inc" type="button" class="w-8 h-8 rounded-full hover:bg-champagne-gold font-label text-label-md" aria-label="Increase quantity">+</button>
+            </div>
+            <button id="detail-add-btn" type="button" class="flex-1 py-gutter-md px-gutter-lg rounded-full bg-royal-purple text-champagne-gold font-body text-label-lg hover:bg-champagne-gold hover:text-light-primary transition-colors">
+              Add to Bag
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Shopping Bag & Checkout Drawer -->
+  <div id="bag-drawer" class="hidden fixed inset-0 z-50" role="dialog" aria-modal="true" aria-labelledby="bag-title">
+    <div id="bag-backdrop" class="absolute inset-0 bg-light-scrim/70"></div>
+    <aside class="absolute right-0 top-0 min-h-screen w-full max-w-md bg-light-surface text-light-on-surface border-l border-champagne-gold/50 p-gutter-lg flex flex-col justify-between gap-gutter-md">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+        <div>
+          <p class="font-label text-label-md text-royal-burgundy uppercase">COCOAX ATELIER</p>
+          <h2 id="bag-title" class="font-headline text-headline-md text-light-primary">Your Cacao Bag</h2>
+        </div>
+        <button id="close-bag-btn" type="button" aria-label="Close shopping bag" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-royal-purple hover:bg-champagne-gold hover:text-light-primary transition-colors">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Free Shipping Progress -->
+      <div class="p-gutter-sm rounded-md bg-royal-purple text-champagne-gold-bright">
+        <p id="shipping-status" class="font-label text-label-md">Add $40.00 more for complimentary Express Couture Shipping</p>
+      </div>
+
+      <!-- Bag Items View -->
+      <div id="bag-view" class="flex-1 flex flex-col justify-between gap-gutter-md">
+        <div id="bag-items" class="flex-1 overflow-y-auto flex flex-col gap-gutter-md">
+          <p id="bag-empty-msg" class="font-body text-body-md text-light-on-surface-variant py-gutter-xl text-center">Your bag is empty. Add a couture bar to begin.</p>
+        </div>
+
+        <div class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface-variant uppercase">Subtotal</span>
+            <span id="bag-subtotal" class="font-label text-title-lg text-light-primary tabular-nums">$0.00</span>
+          </div>
+          <button id="to-checkout-btn" type="button" class="w-full py-gutter-md rounded-full bg-royal-purple text-champagne-gold font-body text-label-lg hover:bg-champagne-gold hover:text-light-primary transition-colors disabled:opacity-40" disabled>
+            Proceed to Checkout
+          </button>
+        </div>
+      </div>
+
+      <!-- Checkout Form View (Inside Drawer) -->
+      <form id="checkout-view" class="hidden flex-1 flex flex-col justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-md">
+          <button id="back-to-bag-btn" type="button" class="self-start inline-flex items-center gap-gutter-xs font-label text-label-md text-royal-purple hover:text-royal-burgundy">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span>Back to Bag</span>
+          </button>
+
+          <div>
+            <label for="chk-name" class="block font-label text-label-md text-light-primary mb-1">FULL NAME</label>
+            <input id="chk-name" type="text" required placeholder="Arianna Vance" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:ring-2 focus:ring-champagne-gold">
+          </div>
+          <div>
+            <label for="chk-email" class="block font-label text-label-md text-light-primary mb-1">EMAIL FOR DROP RECEIPT</label>
+            <input id="chk-email" type="email" required placeholder="you@domain.com" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:ring-2 focus:ring-champagne-gold">
+          </div>
+          <div>
+            <label for="chk-address" class="block font-label text-label-md text-light-primary mb-1">SHIPPING ADDRESS</label>
+            <input id="chk-address" type="text" required placeholder="142 Crosby St, New York, NY" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:ring-2 focus:ring-champagne-gold">
+          </div>
+          <div class="p-gutter-sm rounded-md bg-light-surface-container border border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-md text-royal-purple">EXPRESS COUTURE PAY</span>
+            <span id="checkout-total" class="font-label text-title-md text-light-primary tabular-nums">$0.00</span>
+          </div>
+        </div>
+
+        <button type="submit" class="w-full py-gutter-md rounded-full bg-champagne-gold text-light-primary font-body text-label-lg hover:bg-champagne-gold-bright transition-colors">
+          Complete Couture Order
+        </button>
+      </form>
+
+      <!-- Order Confirmation View -->
+      <div id="order-confirmed-view" class="hidden flex-1 flex flex-col items-center justify-center text-center gap-gutter-md py-gutter-xl">
+        <div class="w-14 h-14 rounded-full bg-royal-purple text-champagne-gold flex items-center justify-center">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">verified</span>
+        </div>
+        <p class="font-label text-label-md text-royal-burgundy uppercase">ORDER #CX-2026-841 CONFIRMED</p>
+        <h3 class="font-display text-headline-md text-light-primary">Your Cacao Drop Is Locked.</h3>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty">We&#39;re wrapping your bars in gold foil right now. Check your inbox for tracking.</p>
+        <button id="done-order-btn" type="button" class="px-gutter-xl py-gutter-sm rounded-full bg-royal-purple text-champagne-gold font-body text-label-lg hover:bg-champagne-gold hover:text-light-primary transition-colors">
+          Keep Exploring
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <script data-stitch-original-script="db171eb4db274f64===../../images/prod_classic_dark.jpg|||a95f6fdc21e452f3===../../images/prod_extra_dark.jpg|||b4494e6faccacdd5===../../images/prod_sea_salt.jpg|||b695e3b074060d2f===../../images/prod_orange_chilli.jpg|||359548659f9aedf1===../../images/prod_almond_sugarfree.jpg|||b695e3b074060d2f===../../images/prod_orange_chilli.jpg|||a95f6fdc21e452f3===../../images/prod_extra_dark.jpg">
+    (function () {
+      const CATALOG = {
+        'midnight-velvet': {
+          id: 'midnight-velvet',
+          name: 'Midnight Velvet',
+          cartName: 'Midnight Velvet (72%)',
+          edition: 'EDITION N°01 • CLASSIC DARK',
+          cacao: '72% CACAO',
+          price: 8.50,
+          notes: 'Roasted Espresso + Fudge',
+          desc: 'Our flagship classic dark bar—silky smooth melt, clean snap, and warm caramelised cacao depth.',
+          origin: 'Ecuador',
+          finish: 'Velvet Snap',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrAYPhTBwRxrl2yeZSIJIJrs7Pcp9qNB8aO9m6T2W98iUm80vEiiYhlwCbsNoCjZmPELb8pJBW55kK9g2n2ktNMaIA2ZtAk0WQ7PQGnB8Y5cjIEfruZYp0OUOPvoZtldKhYSvuuYqlWjzMMRFkgBhiCzwMGmnu_geDpMPfLiNC-ygFA1Vco-MJ4UjmLwo_tlLwX8x7WR4wSUq9hmeyxh_FayCdj-ULeeFj2bBi5TQGc9HRq3yb2P4Yc-Fy_L'
+        },
+        'obsidian-88': {
+          id: 'obsidian-88',
+          name: 'Obsidian 88',
+          cartName: 'Obsidian 88 (88%)',
+          edition: 'EDITION N°02 • EXTRA-DARK',
+          cacao: '88% CACAO',
+          price: 9.50,
+          notes: 'Black Cherry + Raw Nibs',
+          desc: 'Extra-dark, zero bitterness. Slow-conched for 48 hours to unlock bright stone-fruit notes and intense richness.',
+          origin: 'Ghana',
+          finish: 'Deep & Bold',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrA0pTEyzIQ8NjKX5TZ39Coo3L-zhyfBjXvc_7HDOIkLfLAleY78hCs_116z1Mzso2FUteM4o4Or6FLwdAf33ACPU5qgA2vo9IK3pknFRisT6YYe5ofYKKXRaooG6E-iEHVTiGn7KNiyh4ecF09rT8BtrT551FjDybrPKm_IkzUgArJk4dPjV-_n_EkGqxgioUecGVzH5IqgnKfgGmhhA9ULF_7Alotkb_Hpe0wGVPooaVg7yoIyysEa'
+        },
+        'tide-crunch': {
+          id: 'tide-crunch',
+          name: 'Tide & Crunch',
+          cartName: 'Tide & Crunch (75%)',
+          edition: 'EDITION N°03 • SEA SALT',
+          cacao: '75% CACAO',
+          price: 9.00,
+          notes: 'Maldon Flakes + Toffee',
+          desc: 'Crisp pyramid sea salt crystals hand-scattered across velvety 75% dark chocolate for that sweet-salty hit.',
+          origin: 'Ecuador',
+          finish: 'Salted Caramel',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDz976H9-9C--uGyyc9_DLioxW-0bFdnKP83W4LTUGjhMkuk2gs0ZylZO7oaGajTOdc4mGrzdbgo-DXyQUqr-m2Byom9JVUhvhgl8-FYyMyKZWfkT69cEfChOKvPzFuuEeQPKxo2WNIXvbtuZ2vKF2OPszjHcobt26J7-FwUcDf8I4DFj65b1PLqkSCHcaydGLfrjksj3cam-WjF8IAVcfha8n2VowJK7r1Y5ruYhRsa1QbWzZHCQ'
+        },
+        'solar-zest': {
+          id: 'solar-zest',
+          name: 'Solar Zest',
+          cartName: 'Solar Zest (75%)',
+          edition: 'EDITION N°04 • ORANGE-INFUSED',
+          cacao: '75% CACAO',
+          price: 9.50,
+          notes: 'Blood Orange + Cardamom',
+          desc: 'Cold-pressed Sicilian blood orange oil folded into bright Ecuadorian cacao with a subtle cardamom finish.',
+          origin: 'Ecuador',
+          finish: 'Bright Citrus',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrD9XsDZ0QwvJwVFNPs5xL5DBpRp6ws5dODMhl7q006mxMqRnjTXHhFWU2fY79LuFC_XQj_eRxIOtqZGDy_fbLSWRt0mmjEnlozWgfDIox2jfpquUYM7Fdp-r3YAeFPwNx49I7Y4Dq2RbzeLUeYIEejgVrOhoU_j7_Y3XKquIdioUpWG-wmkiWCaAfFex72CKUff2ad2Ac6bDtw8TNdjYu-xu-oGzmKyB2nhE9g3XGqkPsgE09NortSL8IDo3g'
+        },
+        'toasted-crunch': {
+          id: 'toasted-crunch',
+          name: 'Toasted Crunch',
+          cartName: 'Toasted Crunch (70%)',
+          edition: 'EDITION N°05 • ALMOND DARK',
+          cacao: '70% CACAO',
+          price: 9.50,
+          notes: 'Roasted Almond + Vanilla',
+          desc: 'Whole fire-roasted almonds packed into every square of 70% dark chocolate with Madagascar vanilla bean.',
+          origin: 'Peru',
+          finish: 'Nutty Crunch',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrCOGjqXefozJA6rde6nU6E-rlCo6FmQRE-AbvRiLWhkrSHKaf9hhfxFWpBzdpmUZw0OXJQuHCYNLxUQ2Jx9N2B7eLaS5DFK3xGHo6RRNkSkQnc-yR2kbaYozF1RnV9PEipDBy2xGCsZcdBOyn5389rsxzfG-WV3rT4OvGngDA5hbuCf0BvY4xqjfg5EDCkcXQp4v4Xw1zKflLi7m3DsETAqKaZPGNQ5FayMEwdNys6g371devTAyeuv8s5BLxBp'
+        },
+        'inferno-snap': {
+          id: 'inferno-snap',
+          name: 'Inferno Snap',
+          cartName: 'Inferno Snap (78%)',
+          edition: 'EDITION N°06 • CHILLI HEAT',
+          cacao: '78% CACAO',
+          price: 10.00,
+          notes: 'Smoked Cayenne + Cinnamon',
+          desc: 'Starts rich and velvety, then hits with a warm, lingering kick of smoked red cayenne and Ceylon cinnamon.',
+          origin: 'Mexico',
+          finish: 'Warm Heat',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrD9XsDZ0QwvJwVFNPs5xL5DBpRp6ws5dODMhl7q006mxMqRnjTXHhFWU2fY79LuFC_XQj_eRxIOtqZGDy_fbLSWRt0mmjEnlozWgfDIox2jfpquUYM7Fdp-r3YAeFPwNx49I7Y4Dq2RbzeLUeYIEejgVrOhoU_j7_Y3XKquIdioUpWG-wmkiWCaAfFex72CKUff2ad2Ac6bDtw8TNdjYu-xu-oGzmKyB2nhE9g3XGqkPsgE09NortSL8IDo3g'
+        },
+        'zero-guilt': {
+          id: 'zero-guilt',
+          name: 'Zero Guilt 80',
+          cartName: 'Zero Guilt 80 (Sugar-Free)',
+          edition: 'EDITION N°07 • SUGAR-FREE',
+          cacao: '80% CACAO',
+          price: 10.50,
+          notes: 'Monkfruit + Hazelnut',
+          desc: 'All the decadent snap with zero added cane sugar—sweetened naturally with organic monkfruit extract.',
+          origin: 'Ghana',
+          finish: 'Clean Roast',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrA0pTEyzIQ8NjKX5TZ39Coo3L-zhyfBjXvc_7HDOIkLfLAleY78hCs_116z1Mzso2FUteM4o4Or6FLwdAf33ACPU5qgA2vo9IK3pknFRisT6YYe5ofYKKXRaooG6E-iEHVTiGn7KNiyh4ecF09rT8BtrT551FjDybrPKm_IkzUgArJk4dPjV-_n_EkGqxgioUecGVzH5IqgnKfgGmhhA9ULF_7Alotkb_Hpe0wGVPooaVg7yoIyysEa'
+        }
+      };
+
+      // Category Filter
+      const filterChips = document.querySelectorAll('.filter-chip');
+      const productCards = document.querySelectorAll('.product-card');
+      filterChips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const selected = chip.getAttribute('data-filter');
+          filterChips.forEach((c) => {
+            const isMatch = c === chip;
+            c.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
+            if (isMatch) {
+              c.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+              c.classList.add('bg-royal-purple', 'text-champagne-gold');
+            } else {
+              c.classList.remove('bg-royal-purple', 'text-champagne-gold');
+              c.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+            }
+          });
+          productCards.forEach((card) => {
+            const cat = card.getAttribute('data-category');
+            card.classList.toggle('hidden', selected !== 'all' && cat !== selected);
+          });
+        });
+      });
+
+      // Mobile Nav
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileNavPanel = document.getElementById('mobile-nav-panel');
+      if (mobileMenuBtn && mobileNavPanel) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileNavPanel.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileNavPanel.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Bag & Checkout State
+      const bag = {};
+      const bagDrawer = document.getElementById('bag-drawer');
+      const bagBackdrop = document.getElementById('bag-backdrop');
+      const openBagBtn = document.getElementById('open-bag-btn');
+      const closeBagBtn = document.getElementById('close-bag-btn');
+      const bagItemsEl = document.getElementById('bag-items');
+      const bagEmptyMsg = document.getElementById('bag-empty-msg');
+      const bagSubtotalEl = document.getElementById('bag-subtotal');
+      const checkoutTotalEl = document.getElementById('checkout-total');
+      const bagCountBadge = document.getElementById('bag-count-badge');
+      const shippingStatusEl = document.getElementById('shipping-status');
+      const bagView = document.getElementById('bag-view');
+      const checkoutView = document.getElementById('checkout-view');
+      const orderConfirmedView = document.getElementById('order-confirmed-view');
+      const toCheckoutBtn = document.getElementById('to-checkout-btn');
+      const backToBagBtn = document.getElementById('back-to-bag-btn');
+      const doneOrderBtn = document.getElementById('done-order-btn');
+
+      function showDrawerPanel(panel) {
+        bagView.classList.toggle('hidden', panel !== 'bag');
+        checkoutView.classList.toggle('hidden', panel !== 'checkout');
+        orderConfirmedView.classList.toggle('hidden', panel !== 'confirmed');
+      }
+
+      function renderBag() {
+        const entries = Object.values(bag);
+        const totalItems = entries.reduce((sum, item) => sum + item.qty, 0);
+        const subtotal = entries.reduce((sum, item) => sum + item.qty * item.price, 0);
+
+        if (totalItems > 0) {
+          bagCountBadge.textContent = String(totalItems);
+          bagCountBadge.classList.remove('hidden');
+          bagEmptyMsg.classList.add('hidden');
+          toCheckoutBtn.disabled = false;
+        } else {
+          bagCountBadge.classList.add('hidden');
+          bagEmptyMsg.classList.remove('hidden');
+          toCheckoutBtn.disabled = true;
+        }
+
+        const remaining = Math.max(0, 40 - subtotal);
+        shippingStatusEl.textContent = remaining === 0
+          ? 'Unlocked: Complimentary Express Couture Shipping ✦'
+          : 'Add $' + remaining.toFixed(2) + ' more for complimentary Express Couture Shipping';
+
+        bagSubtotalEl.textContent = '$' + subtotal.toFixed(2);
+        checkoutTotalEl.textContent = '$' + subtotal.toFixed(2);
+
+        bagItemsEl.querySelectorAll('.bag-row').forEach((r) => r.remove());
+        entries.forEach((item) => {
+          const row = document.createElement('div');
+          row.className = 'bag-row flex items-center justify-between gap-gutter-md p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant';
+          row.innerHTML = `
+            <div>
+              <p class="font-title text-title-md text-light-primary">${item.name}</p>
+              <p class="font-label text-label-md text-royal-burgundy tabular-nums">$${item.price.toFixed(2)} each</p>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" data-qty-dec="${item.id}" class="w-8 h-8 rounded-full bg-light-surface-container text-light-primary font-label text-label-md hover:bg-champagne-gold" aria-label="Decrease quantity">-</button>
+              <span class="font-label text-label-md tabular-nums px-gutter-xs">${item.qty}</span>
+              <button type="button" data-qty-inc="${item.id}" class="w-8 h-8 rounded-full bg-light-surface-container text-light-primary font-label text-label-md hover:bg-champagne-gold" aria-label="Increase quantity">+</button>
+            </div>
+          `;
+          bagItemsEl.appendChild(row);
+        });
+      }
+
+      function addToBag(id, name, price, qty) {
+        if (!bag[id]) {
+          bag[id] = { id, name, price, qty: 0 };
+        }
+        bag[id].qty += qty;
+        renderBag();
+        showDrawerPanel('bag');
+        bagDrawer.classList.remove('hidden');
+      }
+
+      document.querySelectorAll('.add-to-bag-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          addToBag(
+            btn.getAttribute('data-add-id'),
+            btn.getAttribute('data-add-name'),
+            parseFloat(btn.getAttribute('data-add-price')),
+            1
+          );
+        });
+      });
+
+      bagItemsEl.addEventListener('click', (e) => {
+        const inc = e.target.closest('[data-qty-inc]');
+        const dec = e.target.closest('[data-qty-dec]');
+        if (inc) {
+          const id = inc.getAttribute('data-qty-inc');
+          if (bag[id]) bag[id].qty += 1;
+          renderBag();
+        } else if (dec) {
+          const id = dec.getAttribute('data-qty-dec');
+          if (bag[id]) {
+            bag[id].qty -= 1;
+            if (bag[id].qty <= 0) delete bag[id];
+          }
+          renderBag();
+        }
+      });
+
+      if (openBagBtn) openBagBtn.addEventListener('click', () => { showDrawerPanel('bag'); bagDrawer.classList.remove('hidden'); });
+      if (closeBagBtn) closeBagBtn.addEventListener('click', () => bagDrawer.classList.add('hidden'));
+      if (bagBackdrop) bagBackdrop.addEventListener('click', () => bagDrawer.classList.add('hidden'));
+      if (toCheckoutBtn) toCheckoutBtn.addEventListener('click', () => showDrawerPanel('checkout'));
+      if (backToBagBtn) backToBagBtn.addEventListener('click', () => showDrawerPanel('bag'));
+      if (checkoutView) checkoutView.addEventListener('submit', (e) => {
+        e.preventDefault();
+        Object.keys(bag).forEach((k) => delete bag[k]);
+        renderBag();
+        showDrawerPanel('confirmed');
+      });
+      if (doneOrderBtn) doneOrderBtn.addEventListener('click', () => {
+        bagDrawer.classList.add('hidden');
+        showDrawerPanel('bag');
+      });
+
+      // Product Detail Modal
+      const detailModal = document.getElementById('product-detail-modal');
+      const detailBackdrop = document.getElementById('detail-backdrop');
+      const closeDetailBtn = document.getElementById('close-detail-btn');
+      const detailImg = document.getElementById('detail-img');
+      const detailEdition = document.getElementById('detail-edition');
+      const detailCacao = document.getElementById('detail-cacao');
+      const detailTitle = document.getElementById('detail-title');
+      const detailPrice = document.getElementById('detail-price');
+      const detailNotes = document.getElementById('detail-notes');
+      const detailDesc = document.getElementById('detail-desc');
+      const detailOrigin = document.getElementById('detail-origin');
+      const detailFinish = document.getElementById('detail-finish');
+      const detailQtyEl = document.getElementById('detail-qty');
+      const detailQtyInc = document.getElementById('detail-qty-inc');
+      const detailQtyDec = document.getElementById('detail-qty-dec');
+      const detailAddBtn = document.getElementById('detail-add-btn');
+      const detailGiftWrap = document.getElementById('detail-gift-wrap');
+
+      let activeDetail = null;
+      let detailQty = 1;
+
+      function openDetail(productId) {
+        const p = CATALOG[productId];
+        if (!p) return;
+        activeDetail = p;
+        detailQty = 1;
+        detailImg.src = p.img;
+        detailImg.alt = p.name;
+        detailEdition.textContent = p.edition;
+        detailCacao.textContent = p.cacao;
+        detailTitle.textContent = p.name;
+        detailPrice.textContent = '$' + p.price.toFixed(2);
+        detailNotes.textContent = p.notes;
+        detailDesc.textContent = p.desc;
+        detailOrigin.textContent = p.origin;
+        detailFinish.textContent = p.finish;
+        detailQtyEl.textContent = '1';
+        detailGiftWrap.checked = false;
+        detailModal.classList.remove('hidden');
+      }
+
+      document.querySelectorAll('.detail-trigger').forEach((el) => {
+        el.addEventListener('click', () => openDetail(el.getAttribute('data-open-detail')));
+      });
+      if (detailQtyInc) detailQtyInc.addEventListener('click', () => {
+        detailQty += 1;
+        detailQtyEl.textContent = String(detailQty);
+      });
+      if (detailQtyDec) detailQtyDec.addEventListener('click', () => {
+        if (detailQty > 1) detailQty -= 1;
+        detailQtyEl.textContent = String(detailQty);
+      });
+      if (detailAddBtn) detailAddBtn.addEventListener('click', () => {
+        if (!activeDetail) return;
+        const label = detailGiftWrap.checked ? activeDetail.cartName + ' + Gold Sleeve' : activeDetail.cartName;
+        detailModal.classList.add('hidden');
+        addToBag(activeDetail.id + (detailGiftWrap.checked ? '-gift' : ''), label, activeDetail.price, detailQty);
+      });
+      if (closeDetailBtn) closeDetailBtn.addEventListener('click', () => detailModal.classList.add('hidden'));
+      if (detailBackdrop) detailBackdrop.addEventListener('click', () => detailModal.classList.add('hidden'));
+
+      // Newsletter
+      const newsletterForm = document.getElementById('newsletter-form');
+      const newsletterFeedback = document.getElementById('newsletter-feedback');
+      if (newsletterForm && newsletterFeedback) {
+        newsletterForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          newsletterFeedback.classList.remove('hidden');
+          newsletterForm.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

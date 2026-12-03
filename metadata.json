@@ -1,0 +1,6 @@
+{
+  "name": "CocoaX — Royal Luxury Dark Chocolate",
+  "description": "CocoaX artisan dark chocolate storefront featuring seven single-origin couture bars, tasting notes modal, and interactive shopping bag.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
