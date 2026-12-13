@@ -1,4 +1,3 @@
-````markdown
 #  CocoaX
 
 An artisan dark chocolate storefront featuring seven single-origin couture bars, interactive tasting notes, and an express shopping bag experience.
@@ -118,4 +117,4 @@ npm run build
 - **Design-to-Code Workflow:** Translating a static Stitch AI HTML/CSS prototype into modular, reusable React + TypeScript components using Gemini AI Studio.
 - **Custom Theming with Tailwind CSS v4:** Defining brand color tokens, typography (`Syne`, `Montserrat`, `Space Mono`), and layout spacing directly in `@theme`.
 - **GitHub Pages Deployment with Vite:** Configuring `base: '/CocoaX/'` in `vite.config.ts` and automating builds with GitHub Actions so static assets and routes resolve properly on GitHub Pages.
-````
+
